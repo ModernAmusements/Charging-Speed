@@ -7,6 +7,8 @@ temperature and battery health — styled as a neon-orange GUI.
 No packages, no daemons, no permissions. It reads the battery straight from
 `ioreg` and redraws once per second.
 
+**GitHub:** <https://github.com/ModernAmusements/Charging-Speed>
+
 ```
 ╭──────────────────────────────────────────────────────────────────────────────╮
 │ ● ● ●   MACBOOK POWER MONITOR                              [ CHARGING ]  51% │
@@ -189,6 +191,13 @@ This repository ships context for coding agents:
 - `AGENTS.md` — architecture, data/rendering invariants, and workflows.
 - `.opencode/agents/charge-monitor.md` — a repo-specific OpenCode subagent for
   maintaining and extending the monitor.
+
+OpenCode discovers the agent automatically; no restart is needed. In a session
+opened in this repository, ask the primary agent to use it, for example:
+
+> Use the charge-monitor subagent to add a discharge-power warning threshold.
+
+The agent is registered as `charge-monitor` with `mode: subagent`.
 
 ## License
 
