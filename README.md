@@ -169,6 +169,10 @@ The tests are standard-library `unittest`; no pytest required.
 Charging-Speed/
 ├── charge.py                  # the monitor (single-file, stdlib only)
 ├── Charge Monitor.command     # double-click launcher for Finder
+├── AGENTS.md                  # project context for AI coding agents
+├── .opencode/
+│   └── agents/
+│       └── charge-monitor.md  # repo-specific OpenCode subagent
 ├── Makefile                   # run / test / install shortcuts
 ├── README.md
 ├── LICENSE
@@ -177,6 +181,14 @@ Charging-Speed/
 └── tests/
     └── test_charge.py         # unit tests for parsing and rendering
 ```
+
+## AI agent context
+
+This repository ships context for coding agents:
+
+- `AGENTS.md` — architecture, data/rendering invariants, and workflows.
+- `.opencode/agents/charge-monitor.md` — a repo-specific OpenCode subagent for
+  maintaining and extending the monitor.
 
 ## License
 
