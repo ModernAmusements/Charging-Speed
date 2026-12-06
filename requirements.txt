@@ -1,0 +1,4 @@
+# No third-party dependencies.
+#
+# This project runs on the macOS system Python and only uses the standard
+# library (plistlib, subprocess, argparse, ...). Nothing to install.
